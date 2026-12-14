@@ -1,2 +1,2 @@
 def hello():
-    print("Hello word" )
+    print("Hello word22" )
